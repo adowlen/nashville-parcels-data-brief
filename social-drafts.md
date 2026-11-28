@@ -10,7 +10,7 @@ We pulled the full assessor roll: 287,928 parcels, $250.7B in appraised value. 1
 
 Mailing address is a proxy, not proof of residence - the brief prints the method, the control check, and the limits alongside every figure.
 
-Full brief and reproducible data: [repo link to be added on publication]
+Full brief and reproducible data: https://github.com/adowlen/nashville-parcels-data-brief
 
 #OpenData #CivicTech #DataJournalism #Nashville
 

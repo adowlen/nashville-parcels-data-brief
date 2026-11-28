@@ -1,0 +1,19 @@
+{
+ "pass": true,
+ "checks": {
+  "rows": true,
+  "parcels_davidson_county": true,
+  "value_share_davidson_county": true,
+  "parcels_elsewhere_tennessee": true,
+  "value_share_elsewhere_tennessee": true,
+  "parcels_out_of_state": true,
+  "value_share_out_of_state": true,
+  "parcels_foreign": true,
+  "value_share_foreign": true,
+  "parcels_unknown": true,
+  "value_share_unknown": true,
+  "total_value": true,
+  ">=10_parcels": true,
+  "top_owner": true
+ }
+}

@@ -1,0 +1,25 @@
+rows=287928
+SalePrice: null/unparseable=56293 zero=41934 negative=0 positive=189701 max=715000000.0
+TotlAppr: null/unparseable=3102 zero=97 negative=0 positive=284729 max=1052685500.0
+LandAppr: null/unparseable=3102 zero=100 negative=0 positive=284726 max=747036600.0
+ImprAppr: null/unparseable=3102 zero=33627 negative=0 positive=251199 max=774178600.0
+Acres: null/unparseable=51 zero=70495 negative=0 positive=217382 max=2110.61
+Counter(OwnState) top40: [('TN', 264148), ('CA', 4994), ('TX', 2094), ('FL', 2007), ('GA', 1671), ('AZ', 1446), ('UT', 1290), ('NY', 1127), ('IL', 1118), ('NC', 754), ('PA', 654), ('AL', 616), ('KY', 605), ('NJ', 402), ('OH', 401), ('IN', 381), ('MO', 374), ('VA', 334), ('WA', 299), ('CO', 292), ('MI', 260), ('CT', 256), ('MA', 227), ('MD', 223), ('NV', 187), ('SC', 177), ('MS', 149), ('AR', 136), ('LA', 120), ('MN', 119), ('WI', 97), ('KS', 95), ('DC', 92), ('OR', 86), ('', 61), ('DE', 60), ('OK', 59), ('ND', 58), ('HI', 58), ('WY', 57)]
+Counter(OwnState) distinct=74 blank=61
+Counter(OwnCountry) top40: [('US', 287808), ('', 64), ('CA', 31), ('DE', 7), ('AU', 7), ('GB', 4), ('JP', 3), ('CH', 2), ('NO', 1), ('KY', 1)]
+Counter(OwnCountry) distinct=10 blank=64
+Counter(LUDesc) top40: [('SINGLE FAMILY', 156760), ('RESIDENTIAL CONDO', 55182), ('VACANT RESIDENTIAL LAND', 21356), ('', 17241), ('DUPLEX', 7085), ('ZERO LOT LINE', 5421), ('VACANT RURAL LAND', 3186), ('VACANT COMMERCIAL LAND', 2530), ('OFFICE BLDG (ONE OR TWO STORIES)', 1800), ('PARKING LOT', 1456), ('VACANT RESIENTIAL LAND', 1164), ('CHURCH', 887), ('SMALL WAREHOUSE', 875), ('ONE STORY GENERAL RETAIL STORE', 867), ('CONDOMINIUM OFC OR OTHER COM CONDO', 721), ('STRIP SHOPPING CENTER', 687), ('APARTMENT: LOW RISE (BUILT SINCE 1960)', 667), ('TERMINAL/DISTRIBUTION WARHOUSE', 621), ('AUTO REPAIR/BODY SHOP', 482), ('RESTURANT/CAFETERIA', 446), ('RESIDENTIAL COMBO/MISC', 428), ('MOBILE HOME', 426), ('VACANT INDUSTRIAL LAND', 388), ('AUTO DEALER', 376), ('TRIPLEX', 352), ('FAST FOOD', 341), ('MEDICAL OFFICE (ONE OR TWO STORIES)', 330), ('SMALL SERVICE SHOP', 327), ('LIGHT MANUFACTURING', 309), ('SCHOOL OR COLLEGE', 309), ('MORTUARY/CEMETERY', 305), ('METRO OTHER THAN OFC, SCHOOL,HOSP, OR PARK', 294), ('FARM BUILDINGS ONLY', 289), ('HOTEL/MOTEL', 281), ('CONVENIENCE MARKET WITH GAS', 261), ('QUADPLEX', 242), ('APARTMENT: HIGH RISE (3 STORIES OR GREATER)', 220), ('OFFICE BLDG (3 OR MORE STORIES)', 212), ('BRANCH FINANCIAL INSTITUTION', 178), ('RURAL COMBO', 172)]
+Counter(LUDesc) distinct=90 blank=17241
+Counter(Council) top40: [('05', 10956), ('01', 10887), ('19', 10647), ('20', 10450), ('15', 10392), ('11', 10118), ('17', 9936), ('07', 9882), ('02', 9635), ('06', 9503), ('24', 9194), ('03', 9174), ('08', 9169), ('35', 9009), ('25', 8785), ('31', 8770), ('10', 8762), ('21', 8513), ('22', 7983), ('34', 7980), ('33', 7759), ('09', 7689), ('04', 7490), ('23', 7459), ('16', 7456), ('26', 7327), ('14', 7263), ('12', 7002), ('13', 6523), ('29', 6431), ('28', 5592), ('18', 5557), ('32', 5124), ('27', 4885), ('30', 3992), ('5', 216), ('3', 181), ('2', 149), ('', 53), ('9', 21)]
+Counter(Council) distinct=42 blank=53
+Counter(TaxDist) top40: [('USD', 191515), ('GSD', 78008), ('GO', 4043), ('CBID', 2662), ('FH', 2137), ('OH', 2034), ('UNASSIGNED', 1771), ('GBID', 1442), ('', 1309), ('BM', 1225), ('BH', 929), ('MBID', 788), ('SNDG', 40), ('RT', 22), ('SNDU', 3)]
+Counter(TaxDist) distinct=15 blank=1309
+Counter(PropCity) top40: [('NASHVILLE', 197864), ('ANTIOCH', 31357), ('HERMITAGE', 15253), ('MADISON', 14265), ('OLD HICKORY', 7518), ('GOODLETTSVILLE', 7056), ('BRENTWOOD', 6342), ('JOELTON', 2585), ('WHITES CREEK', 2145), ('NOLENSVILLE', 2125), ('MOUNT JULIET', 523), ('ASHLAND CITY', 340), ('PEGRAM', 325), ('LAVERGNE', 89), ('FRANKLIN', 67), ('', 60), ('RIDGETOP', 9), ('BELLEVUE', 5)]
+Counter(PropCity) distinct=18 blank=60
+Owner blank=51 distinct_raw=229946
+OwnCity blank=139 OwnZip blank=140
+PropZip distinct=39 sample=['', '00000', '37013', '37015', '37027', '37064', '37072', '37076', '37080', '37086']
+TotlAppr>0 included n=284729; TotlAppr<=0/null excluded n=3199
+excluded sample (Owner, LUDesc, TotlAppr, SalePrice): [["JONES, ELIZABETH PRICE", "VACANT RURAL LAND", "0.0", "80000.0"], ["TEMPLE BAPTIST CHURCH, INC.", "CHURCH", "0.0", "0.0"], ["SPIRE TENNESSEE, INC", "VACANT RESIDENTIAL LAND", "0.0", "1759721.0"]]
+included sample (Owner, LUDesc, TotlAppr, SalePrice): [["WEST, EDWARD CORY", "SINGLE FAMILY", "354600.0", "291000.0"], ["MCKISSACK, CEDRIC", "SINGLE FAMILY", "273300.0", "43000.0"], ["GILL, MARY ANN", "SINGLE FAMILY", "405800.0", "0.0"]]
+AUDIT PASS

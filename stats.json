@@ -1,0 +1,409 @@
+{
+ "dataset": "Nashville Parcels (Parcels_view, ArcGIS FeatureServer layer 0), Metropolitan Government of Nashville and Davidson County",
+ "snapshot_date": "2026-11-28",
+ "rows": 287928,
+ "server_count": 287928,
+ "unit": "one row = one parcel on the Davidson County assessor ownership roll as published in the Parcels view",
+ "total_appraised_value_usd": 250731671005.0,
+ "parcels_with_positive_appraisal": 284729,
+ "parcels_value_unknown": 3199,
+ "geography_method": "Owner mailing geography from OwnZip/OwnState/OwnCountry. Davidson County = OwnZip 5-digit in the set of ZIP codes that appear as PropZip in this same roll (39 ZIPs incl. shared-boundary ZIPs; the set is printed in data). Elsewhere Tennessee = OwnState TN with a mailing ZIP outside that set. Foreign = OwnCountry recorded and not US. Unknown = no state and no ZIP. Mailing address is a proxy for owner location, not proof of residence.",
+ "by_geography": {
+  "davidson_county": {
+   "parcels": 247262,
+   "parcel_share_pct": 85.88,
+   "value_usd": 179192793630.0,
+   "value_share_pct": 71.47,
+   "median_value_usd": 417200.0
+  },
+  "elsewhere_tennessee": {
+   "parcels": 16887,
+   "parcel_share_pct": 5.87,
+   "value_usd": 13270499155.0,
+   "value_share_pct": 5.29,
+   "median_value_usd": 326350.0
+  },
+  "foreign": {
+   "parcels": 56,
+   "parcel_share_pct": 0.02,
+   "value_usd": 279715500.0,
+   "value_share_pct": 0.11,
+   "median_value_usd": 573550.0
+  },
+  "out_of_state": {
+   "parcels": 23663,
+   "parcel_share_pct": 8.22,
+   "value_usd": 57980150520.0,
+   "value_share_pct": 23.12,
+   "median_value_usd": 419700.0
+  },
+  "unknown": {
+   "parcels": 60,
+   "parcel_share_pct": 0.02,
+   "value_usd": 8512200.0,
+   "value_share_pct": 0.0,
+   "median_value_usd": 746500.0
+  }
+ },
+ "outside_davidson": {
+  "parcels": 40606,
+  "parcel_share_pct": 14.1,
+  "value_usd": 71530365175.0,
+  "value_share_pct": 28.53
+ },
+ "top_owner_states_outside_tn": {
+  "CA": 4994,
+  "TX": 2094,
+  "FL": 2007,
+  "GA": 1671,
+  "AZ": 1446,
+  "UT": 1290,
+  "NY": 1127,
+  "IL": 1118
+ },
+ "owners": {
+  "distinct_normalized_names": 229211,
+  "single_parcel_owners": 210810,
+  "top_by_parcel_count": [
+   {
+    "owner_n": "METRO GOV'T WW WATER & SEWER",
+    "parcels": 595,
+    "value": 369233600.0
+   },
+   {
+    "owner_n": "MDHA",
+    "parcels": 592,
+    "value": 2201522100.0
+   },
+   {
+    "owner_n": "LEGACY SOUTH, LLC",
+    "parcels": 492,
+    "value": 37322300.0
+   },
+   {
+    "owner_n": "METROPOLITAN NASHVILLE AIRPORT AUTHORITY",
+    "parcels": 378,
+    "value": 334273400.0
+   },
+   {
+    "owner_n": "REGENT HOMES, LLC",
+    "parcels": 364,
+    "value": 45516100.0
+   },
+   {
+    "owner_n": "801 CHURCH, LLC",
+    "parcels": 350,
+    "value": 237808600.0
+   },
+   {
+    "owner_n": "NORMANDY II GENERAL PARTNERSHIP",
+    "parcels": 295,
+    "value": 100775100.0
+   },
+   {
+    "owner_n": "AMH TN DEVELOPMENT, LLC",
+    "parcels": 254,
+    "value": 116018300.0
+   },
+   {
+    "owner_n": "1010 CHURCH OWNER, LLC",
+    "parcels": 248,
+    "value": 47806100.0
+   },
+   {
+    "owner_n": "BARRETT, PAMELA KAYE REVOCABLE TRUST",
+    "parcels": 241,
+    "value": 76050200.0
+   },
+   {
+    "owner_n": "METRO GOV'T",
+    "parcels": 230,
+    "value": 613096200.0
+   },
+   {
+    "owner_n": "COOK, MARVIN",
+    "parcels": 219,
+    "value": 55850200.0
+   },
+   {
+    "owner_n": "EMORY RESIDENCES, LLC",
+    "parcels": 219,
+    "value": 173633000.0
+   },
+   {
+    "owner_n": "MONROE GERMANTOWN, LLC",
+    "parcels": 211,
+    "value": 0.0
+   },
+   {
+    "owner_n": "AVA MADISON, LLC",
+    "parcels": 199,
+    "value": 13930000.0
+   }
+  ],
+  "top_by_value": [
+   {
+    "owner_n": "MDHA",
+    "parcels": 592,
+    "value": 2201522100.0
+   },
+   {
+    "owner_n": "VANDERBILT UNIVERSITY",
+    "parcels": 78,
+    "value": 1541591000.0
+   },
+   {
+    "owner_n": "VANDERBILT UNIVERSITY (THE)",
+    "parcels": 7,
+    "value": 1540192500.0
+   },
+   {
+    "owner_n": "METRO GOV'T CC CONVENTION CENTER AUTHORITY",
+    "parcels": 3,
+    "value": 1290688900.0
+   },
+   {
+    "owner_n": "IDB",
+    "parcels": 8,
+    "value": 945509600.0
+   },
+   {
+    "owner_n": "RHP HOTELS, LLC",
+    "parcels": 2,
+    "value": 908978500.0
+   },
+   {
+    "owner_n": "STATE OF TENN",
+    "parcels": 88,
+    "value": 808921700.0
+   },
+   {
+    "owner_n": "METRO GOV'T",
+    "parcels": 230,
+    "value": 613096200.0
+   },
+   {
+    "owner_n": "VANDERBILT UNIVERSITY, THE",
+    "parcels": 18,
+    "value": 585023600.0
+   },
+   {
+    "owner_n": "OPRY MILLS OPERATING COMPANY, L.L.C",
+    "parcels": 1,
+    "value": 471356400.0
+   },
+   {
+    "owner_n": "GREEN HILLS MALL TRG LLC",
+    "parcels": 4,
+    "value": 449635400.0
+   },
+   {
+    "owner_n": "NW 5+B OFFICE AND RETAIL LLC",
+    "parcels": 2,
+    "value": 418753100.0
+   },
+   {
+    "owner_n": "UNITED STATES OF AMERICA",
+    "parcels": 15,
+    "value": 411264300.0
+   },
+   {
+    "owner_n": "STATE OF TENNESSEE",
+    "parcels": 109,
+    "value": 410281800.0
+   },
+   {
+    "owner_n": "7TH AVENUE NASHVILLE HOTEL OWNER, LLC",
+    "parcels": 1,
+    "value": 371004600.0
+   }
+  ],
+  "concentration": {
+   ">=2": {
+    "owners": 18401,
+    "parcels": 77067,
+    "parcel_share_pct": 26.77,
+    "value_share_pct": 30.14
+   },
+   ">=5": {
+    "owners": 2825,
+    "parcels": 40313,
+    "parcel_share_pct": 14.0,
+    "value_share_pct": 13.06
+   },
+   ">=10": {
+    "owners": 947,
+    "parcels": 28722,
+    "parcel_share_pct": 9.98,
+    "value_share_pct": 8.34
+   },
+   ">=25": {
+    "owners": 280,
+    "parcels": 19067,
+    "parcel_share_pct": 6.62,
+    "value_share_pct": 5.21
+   },
+   ">=50": {
+    "owners": 115,
+    "parcels": 13488,
+    "parcel_share_pct": 4.68,
+    "value_share_pct": 3.82
+   },
+   ">=100": {
+    "owners": 42,
+    "parcels": 8563,
+    "parcel_share_pct": 2.97,
+    "value_share_pct": 2.41
+   }
+  }
+ },
+ "control_same_address": {
+  "parcels": 156139,
+  "davidson_share_pct": 99.98
+ },
+ "single_family_by_geography": {
+  "davidson_county": {
+   "parcels": 144233,
+   "parcel_share_pct": 92.01
+  },
+  "elsewhere_tennessee": {
+   "parcels": 4952,
+   "parcel_share_pct": 3.16
+  },
+  "foreign": {
+   "parcels": 13,
+   "parcel_share_pct": 0.01
+  },
+  "out_of_state": {
+   "parcels": 7561,
+   "parcel_share_pct": 4.82
+  },
+  "unknown": {
+   "parcels": 1,
+   "parcel_share_pct": 0.0
+  }
+ },
+ "single_family_parcels": 156760,
+ "land_use_groups": {
+  "Commercial / other": {
+   "parcels": 16791,
+   "parcel_share_pct": 5.83,
+   "value_share_pct": 23.02,
+   "value_usd": 57706683440.0
+  },
+  "Condominium": {
+   "parcels": 55931,
+   "parcel_share_pct": 19.43,
+   "value_share_pct": 11.35,
+   "value_usd": 28450128500.0
+  },
+  "Industrial / warehouse": {
+   "parcels": 2018,
+   "parcel_share_pct": 0.7,
+   "value_share_pct": 4.49,
+   "value_usd": 11268609664.0
+  },
+  "Institutional / public": {
+   "parcels": 1795,
+   "parcel_share_pct": 0.62,
+   "value_share_pct": 3.98,
+   "value_usd": 9978361075.0
+  },
+  "Multifamily (duplex to apartment)": {
+   "parcels": 8652,
+   "parcel_share_pct": 3.0,
+   "value_share_pct": 10.91,
+   "value_usd": 27361412758.0
+  },
+  "Not recorded": {
+   "parcels": 17241,
+   "parcel_share_pct": 5.99,
+   "value_share_pct": 2.66,
+   "value_usd": 6661676610.0
+  },
+  "Single family": {
+   "parcels": 156760,
+   "parcel_share_pct": 54.44,
+   "value_share_pct": 38.69,
+   "value_usd": 97001787484.0
+  },
+  "Vacant land": {
+   "parcels": 28740,
+   "parcel_share_pct": 9.98,
+   "value_share_pct": 4.91,
+   "value_usd": 12303011474.0
+  }
+ },
+ "council": {
+  "districts": 35,
+  "parcels_with_district": 287875,
+  "highest_outside_share": [
+   {
+    "district": 19,
+    "parcels": 10647,
+    "value_usd": 41701425528.0,
+    "outside_davidson_parcel_share_pct": 37.2
+   },
+   {
+    "district": 2,
+    "parcels": 9784,
+    "value_usd": 6992790249.0,
+    "outside_davidson_parcel_share_pct": 22.14
+   },
+   {
+    "district": 21,
+    "parcels": 8513,
+    "value_usd": 7162829044.0,
+    "outside_davidson_parcel_share_pct": 20.58
+   },
+   {
+    "district": 17,
+    "parcels": 9936,
+    "value_usd": 11122050586.0,
+    "outside_davidson_parcel_share_pct": 20.3
+   },
+   {
+    "district": 32,
+    "parcels": 5124,
+    "value_usd": 5324955753.0,
+    "outside_davidson_parcel_share_pct": 20.3
+   }
+  ],
+  "lowest_outside_share": [
+   {
+    "district": 25,
+    "parcels": 8785,
+    "value_usd": 12218254158.0,
+    "outside_davidson_parcel_share_pct": 8.65
+   },
+   {
+    "district": 35,
+    "parcels": 9009,
+    "value_usd": 5773716149.0,
+    "outside_davidson_parcel_share_pct": 8.64
+   },
+   {
+    "district": 22,
+    "parcels": 7983,
+    "value_usd": 4669637075.0,
+    "outside_davidson_parcel_share_pct": 8.41
+   },
+   {
+    "district": 23,
+    "parcels": 7459,
+    "value_usd": 11155717386.0,
+    "outside_davidson_parcel_share_pct": 8.26
+   },
+   {
+    "district": 34,
+    "parcels": 7980,
+    "value_usd": 13144421826.0,
+    "outside_davidson_parcel_share_pct": 5.89
+   }
+  ]
+ },
+ "human_scale_derived": {
+  "one_in_x_outside_value": 3.5,
+  "outside_parcels_per_day_note": "share form used in brief"
+ }
+}
